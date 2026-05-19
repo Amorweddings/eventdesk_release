@@ -1,0 +1,6 @@
+{
+  "version": "1.0.5",
+  "downloadUrl": "https://raw.githubusercontent.com/Amorweddings/eventdesk_release/main/EventDesk-v1.0.5.apk",
+  "description": "Initial Release with auto-update support, UI enhancements and bug fixes.",
+  "forceUpdate": false
+}
